@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Willian!
 
 Sou desenvolvedor **Front-End** focado em criar sites modernos, responsivos e otimizados.  
-Trabalho com **HTML5, CSS3 e JavaScript**, além de estar em constante aprendizado em **React**.  
+Trabalho com **HTML5, CSS3 e JavaScript**, **React**. Conhecimento em Back-end (como o Node.js, Phyton, com noções de APIs e bancos de dados como o MongoDB e o MySQL).  
 Meu objetivo é ajudar empresas e profissionais a terem presença digital de forma simples e profissional, criando sites que transmitam confiança e gerem resultados.
 
 ---
@@ -19,7 +19,9 @@ Meu objetivo é ajudar empresas e profissionais a terem presença digital de for
 - **HTML5** → Estrutura de páginas
 - **CSS3** → Estilos, cores e responsividade
 - **JavaScript (ES6+)** → Interatividade e funcionalidades
-- **React (aprendizado)** → Criação de interfaces modernas
+- **React** → Criação de interfaces modernas
+- **Phyton** → Processamento de dados
+- **Node.js (básico)** → Servidor
 - **GitHub Pages / Netlify** → Publicação de sites
 
 ---
@@ -42,6 +44,9 @@ Meu objetivo é ajudar empresas e profissionais a terem presença digital de for
 
 - <a href="https://williansf-19.github.io/eventos/" target=_blank>🎉 Site Salão de Festas</a>
    - Site institucional moderno e responsivo para divulgação de salões de festas e eventos, com destaque para fotos, serviços e contato rápido pelo WhatsApp.
+ 
+- <a href="https://williansf-19.github.io/ysnutricao/" target=_blank>🍎 Site de Nutrição</a>
+   - Landing Page moderna e responsivo para maximizar a taxa de agendamento de consultas (conversão).
 
 
 ---
