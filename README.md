@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Willian!
 
 Sou desenvolvedor **Front-End** focado em criar sites modernos, responsivos e otimizados.  
-Trabalho com **HTML5, CSS3 e JavaScript**, **React**. Conhecimento em Back-end (como o Node.js, Phyton, com noções de APIs e bancos de dados como o MongoDB e o MySQL).  
+Trabalho com **HTML5, CSS3 e JavaScript**, **React**.  
 Meu objetivo é ajudar empresas e profissionais a terem presença digital de forma simples e profissional, criando sites que transmitam confiança e gerem resultados.
 
 ---
@@ -20,8 +20,6 @@ Meu objetivo é ajudar empresas e profissionais a terem presença digital de for
 - **CSS3** → Estilos, cores e responsividade
 - **JavaScript (ES6+)** → Interatividade e funcionalidades
 - **React** → Criação de interfaces modernas
-- **Phyton** → Processamento de dados
-- **Node.js (básico)** → Servidor
 - **GitHub Pages / Netlify** → Publicação de sites
 
 ---
