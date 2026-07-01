@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Willian!
 
-Sou desenvolvedor **Front-End** focado em criar sites modernos, responsivos e otimizados.  
+Focado mais na parte de **Front-End**, em constante aprendizado em criar sites modernos, responsivos e otimizados.  
 Trabalho com **HTML5, CSS3 e JavaScript**, **React**.  
 Meu objetivo é ajudar empresas e profissionais a terem presença digital de forma simples e profissional, criando sites que transmitam confiança e gerem resultados.
 
@@ -20,7 +20,7 @@ Meu objetivo é ajudar empresas e profissionais a terem presença digital de for
 - **CSS3** → Estilos, cores e responsividade
 - **JavaScript (ES6+)** → Interatividade e funcionalidades
 - **React** → Criação de interfaces modernas
-- **GitHub Pages / Netlify** → Publicação de sites
+- **GitHub Pages / Vercel / Netlify** → Publicação de sites
 
 ---
 
