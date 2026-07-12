@@ -1,18 +1,26 @@
 # 👋 Olá, eu sou o Willian!
 
-Focado mais na parte de **Front-End**, em constante aprendizado em criar sites modernos, responsivos e otimizados.  
-Trabalho com **HTML5, CSS3 e JavaScript**, **React**.  
-Meu objetivo é ajudar empresas e profissionais a terem presença digital de forma simples e profissional, criando sites que transmitam confiança e gerem resultados.
+Desenvolvedor web com foco em Front-end e estou direcionando meus estudos para atuar como Desenvolvedor SEO Jr.
+ 
+Conhecimentos em **HTML semântico**, **CSS, JavaScript, React, Next.js, Git e GitHub**. Em SEO técnico, venho estudando toda a estrutura do site para está sempre otimizando para aparecer melhor nos mecanismos de busca.  
+ 
+Para transformar o aprendizado em prática, desenvolvi para um cliente real um sistema de gestão para uma oficina automotiva. A aplicação foi construída com **Next.js, React, TypeScript** e **Supabase** e permite controlar clientes, veículos, ordens de serviço, fotos e histórico de atendimentos.
+ 
+Nesse projeto, trabalhei com autenticação, perfis de acesso, banco de dados **PostgreSQL**, segurança com **Row Level Security**, armazenamento privado de imagens, pesquisa por cliente ou placa e otimização das fotos antes do upload.
+ 
+Minha experiência anterior em atividades operacionais e atendimento ao cliente contribuiu para desenvolver responsabilidade, organização, atenção aos detalhes e facilidade para compreender as necessidades do negócio.
+ 
+Busco uma oportunidade como **Desenvolvedor SEO Jr**. na qual possa aprender com profissionais mais experientes, contribuir com meus conhecimentos de **Front-end** e evoluir por meio de desafios reais.
 
 ---
 
 ## 🎓 Formação e Cursos
 
 - 📘 **Curso de Desenvolvimento Front-End (HTML, CSS e JavaScript) — Microsoft**  
-  Carga horária: **100h**  
+  Carga horária: **2h**  
 
 - 🎓 **Curso de Desenvolvedor Web (HTML, CSS e JavaScript) — Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS)** *(EAD)*  
-  Carga horária: **200h**  
+  Carga horária: **100h**  
 
 
 ## 🚀 Tecnologias que utilizo
