@@ -1,16 +1,40 @@
-# 👋 Olá, eu sou o Willian!
+# Olá, eu sou o Willian! 👋
 
-Desenvolvedor web com foco em Front-end e estou direcionando meus estudos para atuar como Desenvolvedor SEO Jr.
- 
-Conhecimentos em **HTML semântico**, **CSS, JavaScript, React, Next.js, Git e GitHub**. Em SEO técnico, venho estudando toda a estrutura do site para está sempre otimizando para aparecer melhor nos mecanismos de busca.  
- 
-Para transformar o aprendizado em prática, desenvolvi para um cliente real um sistema de gestão para uma oficina automotiva. A aplicação foi construída com **Next.js, React, TypeScript** e **Supabase** e permite controlar clientes, veículos, ordens de serviço, fotos e histórico de atendimentos.
- 
-Nesse projeto, trabalhei com autenticação, perfis de acesso, banco de dados **PostgreSQL**, segurança com **Row Level Security**, armazenamento privado de imagens, pesquisa por cliente ou placa e otimização das fotos antes do upload.
- 
-Minha experiência anterior em atividades operacionais e atendimento ao cliente contribuiu para desenvolver responsabilidade, organização, atenção aos detalhes e facilidade para compreender as necessidades do negócio.
- 
-Busco uma oportunidade como **Desenvolvedor SEO Jr**. na qual possa aprender com profissionais mais experientes, contribuir com meus conhecimentos de **Front-end** e evoluir por meio de desafios reais.
+Desenvolvedor Front-end e estou direcionando meus estudos e projetos para atuar como Desenvolvedor SEO Jr.
+
+Tenho conhecimentos em HTML semântico, CSS, JavaScript, TypeScript, React, Next.js, Git e GitHub. Em SEO técnico, estudo estrutura semântica, hierarquia de títulos, metadados, rastreamento, indexação, acessibilidade, responsividade e desempenho.
+
+## 💼 Projeto real
+
+Desenvolvi um sistema de gestão para uma oficina automotiva utilizando Next.js, React, TypeScript, Supabase e PostgreSQL.
+
+O sistema permite:
+
+- gerenciar clientes e veículos;
+- cadastrar e acompanhar ordens de serviço;
+- armazenar fotografias dos veículos;
+- consultar o histórico de atendimentos;
+- pesquisar por cliente ou placa;
+- controlar o acesso de administradores e operadores;
+- otimizar imagens antes do upload.
+
+Durante o desenvolvimento, trabalhei com autenticação, banco de dados relacional, perfis de acesso, Row Level Security (RLS), armazenamento privado e otimização de imagens.
+
+> Por se tratar de um sistema desenvolvido para um cliente real, informações sensíveis, credenciais e dados comerciais não são expostos publicamente.
+
+## 🔎 Conhecimentos em SEO técnico
+
+- HTML semântico
+- Hierarquia de títulos
+- Title e meta description
+- Meta robots
+- URLs e links rastreáveis
+- Canonical
+- Textos alternativos em imagens
+- Acessibilidade
+- Responsividade
+- Noções de rastreamento e indexação
+- Otimização básica de desempenho
 
 ---
 
@@ -20,16 +44,28 @@ Busco uma oportunidade como **Desenvolvedor SEO Jr**. na qual possa aprender com
   Carga horária: **2h**  
 
 - 🎓 **Curso de Desenvolvedor Web (HTML, CSS e JavaScript) — Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS)** *(EAD)*  
-  Carga horária: **100h**  
+  Carga horária: **100h**
+
+  ## 📚 Atualmente aprimorando
+
+- SEO técnico
+- JavaScript
+- React e Next.js
+- Git e fluxo de Pull Requests
 
 
 ## 🚀 Tecnologias que utilizo
-- **HTML5** → Estrutura de páginas
-- **CSS3** → Estilos, cores e responsividade
-- **JavaScript (ES6+)** → Interatividade e funcionalidades
-- **React** → Criação de interfaces modernas
-- **GitHub Pages / Vercel / Netlify** → Publicação de sites
-
+- **HTML5** → Estrutura semântica e acessível
+- **CSS3** → Estilização, layouts e responsividade
+- **JavaScript** → Interatividade e manipulação do DOM
+- **React** → Construção de interfaces componentizadas
+- **Next.js** → Desenvolvimento de aplicações React
+- **Supabase** → Autenticação, banco de dados e armazenamento
+- **PostgreSQL** → Banco de dados relacional
+- **Git** → Versionamento de código
+- **GitHub** → Repositórios, branches e Pull Requests
+- **Vercel** → Publicação de aplicações Next.js
+- **GitHub Pages** → Publicação de sites estáticos
 ---
 
 ## 📂 Projetos em Destaque
@@ -53,6 +89,11 @@ Busco uma oportunidade como **Desenvolvedor SEO Jr**. na qual possa aprender com
  
 - <a href="https://williansf-19.github.io/ysnutricao/" target=_blank>🍎 Site de Nutrição</a>
    - Landing Page moderna e responsivo para maximizar a taxa de agendamento de consultas (conversão).
+ 
+
+## 🎯 Objetivo profissional
+
+Busco uma oportunidade como Desenvolvedor SEO Jr., na qual eu possa contribuir com meus conhecimentos de Front-end, aprender com profissionais mais experientes e evoluir por meio de desafios reais.
 
 
 ---
