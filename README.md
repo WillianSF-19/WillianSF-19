@@ -40,7 +40,7 @@ Todos são sites fictícios, criados apenas para apresentar um pouco do meu trab
 - <a href="https://williansf-19.github.io/salaodebeleza/" target=_blank>💇‍♀️ Site Salão de Beleza</a> — layout responsivo, com agendamento via WhatsApp.
 - <a href="https://williansf-19.github.io/barbearia/" target=_blank>💈 Site Barbearia</a> — apresentação de cortes, barba e contato direto com clientes.
 - <a href="https://williansf-19.github.io/escritorioadvocacia/" target=_blank>⚖️ Site Escritório de Advocacia</a> — site institucional sóbrio e responsivo.
-- <a href="https://github.com/WillianSF-19/odontoprime" target=_blank>🦷 Site Clínica Odontológica</a> — site institucional feito com Next.js, React, TypeScript e Tailwind CSS, responsivo.
+- <a href="https://williansf-19.github.io/odontoprime/" target=_blank>🦷 Site Clínica Odontológica</a> — site institucional feito com Next.js, React, TypeScript e Tailwind CSS, responsivo.
 - <a href="https://williansf-19.github.io/ysnutricao/" target=_blank>🍎 Site de Nutrição</a> — landing page responsiva focada no agendamento de consultas.
 
 ## 🎓 Formação
