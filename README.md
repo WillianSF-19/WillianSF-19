@@ -9,16 +9,21 @@ Desenvolvedor Web Front-end com experiência em lojas de e-commerce na plataform
 
 ## 🚗 Projeto real: sistema de gestão para oficina automotiva
 
-Desenvolvido com Next.js, React, TypeScript, Supabase e PostgreSQL. O sistema permite:
+Sistema web **em uso diário por um cliente real desde junho de 2026**, que substituiu o controle feito totalmente em papel e à mão. Projeto individual, da análise de requisitos à publicação.
 
-- gerenciar clientes e veículos;
-- cadastrar e acompanhar ordens de serviço;
-- armazenar fotografias dos veículos e consultar o histórico de atendimentos;
-- pesquisar por cliente ou placa;
-- controlar o acesso de administradores e operadores (Row Level Security);
-- otimizar imagens antes do upload.
+**Stack:** Next.js, React, TypeScript, Supabase e PostgreSQL.
 
-> Por se tratar de um sistema desenvolvido para um cliente real, informações sensíveis, credenciais e dados comerciais não são expostos publicamente.
+**O que faz:**
+
+- cadastro de clientes e veículos;
+- ordens de serviço com acompanhamento de status;
+- histórico fotográfico dos veículos e histórico de atendimentos;
+- busca por cliente ou placa;
+- dashboard e fluxo da entrada até a entrega do veículo.
+
+**Destaques técnicos:** autenticação com perfis Admin e Operador, Row Level Security, armazenamento privado de imagens e otimização das fotos no navegador (WebP, até 1280 px) para reduzir o uso de armazenamento.
+
+> Por ser um sistema em produção para um cliente real, código, dados e credenciais não são públicos.
 
 ## 🚀 Tecnologias
 
